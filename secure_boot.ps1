@@ -12,7 +12,6 @@ try {
     } else {
         $SecureBoot_Status = "Error: $($_ | Out-String)"
     }
-    $SecureBoot_Status = "Error: $($_ | Out-String)"
 }
 
 Write-Output $SecureBoot_Status
